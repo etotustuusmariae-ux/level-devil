@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Level Devil Clone</title>
+  <style>
+    body { margin:0; background:#222; overflow:hidden; }
+    canvas { display:block; margin:0 auto; background:#333; }
+    #hud {
+      position:absolute; top:10px; left:10px; color:#fff;
+      font-family:Arial, sans-serif; font-size:16px;
+    }
+  </style>
+</head>
+<body>
+  <div id="hud">Nível: <span id="level">1</span> | Tempo: <span id="time">0</span>s</div>
+  <canvas id="game" width="640" height="480"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
